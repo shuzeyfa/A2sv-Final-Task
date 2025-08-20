@@ -1,61 +1,74 @@
+A2sv Final Task
 
- 💼 Job Listing Application
+A Next.js + TypeScript project built as part of the A2SV Final Task.
+This project follows modern development practices, with testing, linting, and optimized builds.
 
-A simple and responsive job listing platform built with **Next.js (App Router)**, **React**, and **Tailwind CSS**. This project includes a job card component, dummy job data, and a detailed description page.
+🚀 Tech Stack
 
- ✨ Features
+Next.js (React framework)
 
-- 🔁 Reusable `JobCard` component
-- 🔍 Sort jobs by Alphabetic, Start Date, or Posted Date
-- 📋 Detailed job view with responsibilities, requirements, and skills
-- 💅 Fully styled with Tailwind CSS
-- 📦 Typed with TypeScript
-- 
+TypeScript (static typing)
 
- 🚀 Getting Started
+Tailwind CSS / PostCSS (styling)
 
-```bash
-# Clone the repo
-git clone https://github.com/your-username/job-listing-app.git
-cd job-listing-app
+Jest (testing)
 
-# Install dependencies
+ESLint (linting)
+
+Babel (build configuration)
+
+📂 Project Structure
+├── public/              # Static assets
+├── src/                 # Application source code
+│   ├── components/      # Reusable UI components
+│   ├── pages/           # App routes
+│   ├── styles/          # Global styles
+│   └── ...              # Other features
+├── jest.config.js       # Jest configuration
+├── tsconfig.json        # TypeScript configuration
+├── next.config.ts       # Next.js configuration
+├── package.json         # Project metadata and scripts
+└── README.md            # Project documentation
+
+📦 Installation
+
+Clone the repository and install dependencies:
+
+git clone <your-repo-url>
+cd A2sv-Final-Task
 npm install
 
-# Start development server
+▶️ Running the App
+
+Start the development server:
+
 npm run dev
-```
 
-## 🧠 Technologies Used
 
-- Next.js (App Router)
-- React
-- Tailwind CSS
-- TypeScript
-- lucide-react for icons
+The app will be available at:
+👉 http://localhost:3000
 
-## 🗃️ Project Structure
+🧪 Testing
 
-```
-app/
-├─ components/JobCard.tsx      # Card UI component
-├─ description/[id]/page.tsx   # Dynamic job detail page
-├─ data/data.ts                # Dummy job data
-├─ page.tsx                    # Job listings page
-```
+Run unit tests with Jest:
 
-## 📚 Task Completion Summary
+npm run test
 
-| Requirement                                | Status ✅ |
-|-------------------------------------------|-----------|
-| Card Component Built                       | ✅        |
-| Dummy Job Data Used                        | ✅        |
-| Avatar Images Displayed                    | ✅        |
-| Job Description Page Built with Tailwind   | ✅        |
-| Clean Code with TypeScript                 | ✅        |
-| Screenshots Included in README             | ✅        |
+🛠️ Linting
 
-## 🙋 Author
+Check for linting errors:
 
-Huzeyfa Suleyman  
+npm run lint
 
+📦 Build for Production
+npm run build
+npm run start
+
+
+🤝 Contributing
+
+Contributions are welcome! Please fork the repo and create a pull request.
+
+📜 License
+
+This project is licensed under the MIT License.
